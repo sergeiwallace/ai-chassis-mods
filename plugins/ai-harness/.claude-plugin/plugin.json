@@ -1,0 +1,14 @@
+{
+  "name": "ai-harness",
+  "version": "0.6.0",
+  "description": "ai-harness TUI indicators and an expandable Inbox above the prompt, with an optional detail pane",
+  "author": {"name": "Sergei Wallace"},
+  "userConfig": {
+    "ascii": {
+      "type": "boolean",
+      "title": "ASCII glyphs",
+      "description": "Draw every indicator glyph in its ASCII form, for a terminal font that lacks them.",
+      "default": false
+    }
+  }
+}

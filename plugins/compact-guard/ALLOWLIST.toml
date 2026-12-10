@@ -1,0 +1,3 @@
+hooks = ["session.start", "turn.start", "turn.complete", "command.run"]
+calls = ["clock.after", "clock.every", "clock.now", "command.register", "command.run", "env.get", "fs.exists", "fs.list", "fs.read", "fs.write", "process.run", "prompt.fill", "prompt.read", "session.compact", "session.id", "session.version", "ui.log", "ui.status", "ui.toast"]
+env_reads = ["AIH_COMPACT_MOD_ROOT", "AI_HARNESS_ROOT", "HOME", "PROJECTS_DIR", "USERPROFILE"]

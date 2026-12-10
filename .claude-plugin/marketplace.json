@@ -1,0 +1,26 @@
+{
+  "name": "ai-chassis-mods",
+  "owner": {
+    "name": "Sergei Wallace"
+  },
+  "metadata": {
+    "description": "Claude Code plugins that draw bands, panes and an in-session command transport from versioned local state files."
+  },
+  "plugins": [
+    {
+      "name": "ai-harness",
+      "source": "./plugins/ai-harness",
+      "description": "Indicators and an expandable Inbox above the prompt: armed prompt injections, pending plugin reloads and unread messages, with an optional detail pane"
+    },
+    {
+      "name": "gmail-inbox",
+      "source": "./plugins/gmail-inbox",
+      "description": "Released Gmail inbox and draft status in a band, with an optional pane"
+    },
+    {
+      "name": "compact-guard",
+      "source": "./plugins/compact-guard",
+      "description": "Compacts this session, or runs one slash command in it, in process when nothing can type into it"
+    }
+  ]
+}

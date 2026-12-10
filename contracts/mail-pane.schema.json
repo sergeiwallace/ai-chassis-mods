@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "measured_at", "expires_at", "text", "draft_status"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "measured_at": {"type": "string", "format": "date-time"},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "text": {"type": "string"},
+    "draft_status": {"enum": [null, "ok", "denied", "private-review-required", "SERVICE_UNAVAILABLE"]}
+  }
+}

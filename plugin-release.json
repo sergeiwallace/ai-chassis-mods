@@ -1,0 +1,24 @@
+{
+  "$comment": "Which plugin versions must rise when what changes. A change under a plugin's paths, outside its ignore patterns, needs a higher version in its manifest than on base.",
+  "base": "main",
+  "plugins": [
+    {
+      "name": "ai-harness",
+      "manifest": "plugins/ai-harness/.claude-plugin/plugin.json",
+      "paths": ["plugins/ai-harness/"],
+      "ignore": ["*.test.ts", "*/tests/*"]
+    },
+    {
+      "name": "gmail-inbox",
+      "manifest": "plugins/gmail-inbox/.claude-plugin/plugin.json",
+      "paths": ["plugins/gmail-inbox/"],
+      "ignore": ["*.test.ts", "*/tests/*"]
+    },
+    {
+      "name": "compact-guard",
+      "manifest": "plugins/compact-guard/.claude-plugin/plugin.json",
+      "paths": ["plugins/compact-guard/"],
+      "ignore": ["*.test.ts", "*/tests/*"]
+    }
+  ]
+}
