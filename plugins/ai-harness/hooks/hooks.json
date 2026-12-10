@@ -1,0 +1,4 @@
+{
+  "description": "The ai-harness indicators: a band row, the /aih pane and toasts drawn from the host's indicator contract",
+  "modules": ["./register.ts"]
+}

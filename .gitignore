@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.env
+.vscode/
+.idea/
+__pycache__/
+
+plugins/*/tsconfig.json
+plugins/*/.claude-plugin/types/

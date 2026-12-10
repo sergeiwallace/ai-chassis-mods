@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fleet Claude Code mod UI conformance",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["profile", "allowlist", "band", "pane"],
+  "properties": {
+    "profile": {"enum": ["band-pane", "headless-transport"]},
+    "allowlist": {"const": true},
+    "band": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["component", "layout", "disclosure", "respectsSurfaceBudget", "yieldsToSurvey", "untrustedContent"],
+          "properties": {
+            "component": {"const": "AbovePrompt"},
+            "layout": {"const": "stacked-rows"},
+            "disclosure": {"const": "summary-and-rows"},
+            "respectsSurfaceBudget": {"const": true},
+            "yieldsToSurvey": {"const": true},
+            "untrustedContent": {"const": "Text"}
+          }
+        }
+      ]
+    },
+    "pane": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["component", "focus", "closeOnEscape", "syncEvent", "untrustedContent"],
+          "properties": {
+            "component": {"const": "Pane"},
+            "focus": {"const": true},
+            "closeOnEscape": {"const": true},
+            "syncEvent": {"const": "ui.close"},
+            "untrustedContent": {"const": "Text"}
+          }
+        }
+      ]
+    }
+  },
+  "if": {"properties": {"profile": {"const": "headless-transport"}}},
+  "then": {"properties": {"band": {"type": "null"}, "pane": {"type": "null"}}},
+  "else": {"properties": {"band": {"type": "object"}}}
+}

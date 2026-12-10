@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -uo pipefail
+
+if ! command -v public-repo-name-check >/dev/null 2>&1; then
+    echo "pre-push: public-repo-name-check is not on PATH, so the tree cannot be checked; push refused" >&2
+    exit 1
+fi
+
+public-repo-name-check --tree .
+rc=$?
+if [ "$rc" -ne 0 ]; then
+    echo "pre-push: public-repo-name-check --tree . exited $rc; push refused" >&2
+    exit 1
+fi
