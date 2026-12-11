@@ -1,0 +1,9 @@
+{
+  "target": "claude",
+  "api": "2.1.345",
+  "capabilities": {
+    "released-mail-and-drafts": "claude plugin test plugins/gmail-inbox; harness tests/test_mod_parity.py frozen tree and native suite",
+    "focus-disclosure-and-opt-out": "claude plugin test plugins/gmail-inbox; harness tests/test_mod_parity.py frozen tree and native suite",
+    "stale-and-foreign-mail-refusal": "claude plugin test plugins/gmail-inbox; harness tests/test_mod_parity.py frozen tree and native suite"
+  }
+}

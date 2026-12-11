@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "id": "compact-guard",
+  "effects": [
+    "call-bridge",
+    "clock",
+    "fill-draft",
+    "read-draft",
+    "read-state",
+    "session-command",
+    "write-verdict"
+  ],
+  "behaviors": [
+    {
+      "id": "presence-and-idle-claim",
+      "requires": [
+        "presence-and-idle-claim"
+      ],
+      "effects": [
+        "read-state",
+        "clock",
+        "call-bridge"
+      ]
+    },
+    {
+      "id": "compact-and-command-outcomes",
+      "requires": [
+        "compact-and-command-outcomes"
+      ],
+      "effects": [
+        "call-bridge",
+        "session-command",
+        "write-verdict"
+      ]
+    },
+    {
+      "id": "draft-safety-and-refusal",
+      "requires": [
+        "draft-safety-and-refusal"
+      ],
+      "effects": [
+        "read-draft",
+        "fill-draft",
+        "call-bridge"
+      ]
+    },
+    {
+      "id": "busy-retry-expiry-and-opt-out",
+      "requires": [
+        "busy-retry-expiry-and-opt-out"
+      ],
+      "effects": [
+        "read-state",
+        "clock",
+        "call-bridge"
+      ]
+    }
+  ],
+  "shared": {},
+  "targets": {
+    "claude": {
+      "profile": "translation/compact-guard/claude.json",
+      "files": {
+        ".claude-plugin/plugin.json": "plugins/compact-guard/.claude-plugin/plugin.json",
+        "ALLOWLIST.toml": "plugins/compact-guard/ALLOWLIST.toml",
+        "hooks/hooks.json": "plugins/compact-guard/hooks/hooks.json",
+        "hooks/register.ts": "plugins/compact-guard/hooks/register.ts",
+        "tests/compact-guard.test.ts": "plugins/compact-guard/tests/compact-guard.test.ts"
+      }
+    },
+    "pi": {
+      "profile": "translation/compact-guard/pi.json",
+      "files": {}
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "ai-harness",
+  "effects": [
+    "clock",
+    "draw-ui",
+    "fill-draft",
+    "read-state",
+    "refresh-indicators",
+    "session-store"
+  ],
+  "behaviors": [
+    {
+      "id": "indicator-and-inbox-render",
+      "requires": [
+        "indicator-and-inbox-render"
+      ],
+      "effects": [
+        "read-state",
+        "draw-ui"
+      ]
+    },
+    {
+      "id": "focus-disclosure-and-opt-out",
+      "requires": [
+        "focus-disclosure-and-opt-out"
+      ],
+      "effects": [
+        "draw-ui",
+        "session-store"
+      ]
+    },
+    {
+      "id": "draft-preserving-actions",
+      "requires": [
+        "draft-preserving-actions"
+      ],
+      "effects": [
+        "fill-draft"
+      ]
+    },
+    {
+      "id": "refresh-and-timer-teardown",
+      "requires": [
+        "refresh-and-timer-teardown"
+      ],
+      "effects": [
+        "read-state",
+        "clock",
+        "refresh-indicators"
+      ]
+    }
+  ],
+  "shared": {},
+  "targets": {
+    "claude": {
+      "profile": "translation/ai-harness/claude.json",
+      "files": {
+        ".claude-plugin/plugin.json": "plugins/ai-harness/.claude-plugin/plugin.json",
+        "ALLOWLIST.toml": "plugins/ai-harness/ALLOWLIST.toml",
+        "hooks/band.test.ts": "plugins/ai-harness/hooks/band.test.ts",
+        "hooks/components/band.ts": "plugins/ai-harness/hooks/components/band.ts",
+        "hooks/components/glyphs.ts": "plugins/ai-harness/hooks/components/glyphs.ts",
+        "hooks/components/look.ts": "plugins/ai-harness/hooks/components/look.ts",
+        "hooks/components/pane.ts": "plugins/ai-harness/hooks/components/pane.ts",
+        "hooks/components/surface.ts": "plugins/ai-harness/hooks/components/surface.ts",
+        "hooks/contract.ts": "plugins/ai-harness/hooks/contract.ts",
+        "hooks/hooks.json": "plugins/ai-harness/hooks/hooks.json",
+        "hooks/indicators.ts": "plugins/ai-harness/hooks/indicators.ts",
+        "hooks/look.test.ts": "plugins/ai-harness/hooks/look.test.ts",
+        "hooks/messages.test.ts": "plugins/ai-harness/hooks/messages.test.ts",
+        "hooks/messages.ts": "plugins/ai-harness/hooks/messages.ts",
+        "hooks/minimize.test.ts": "plugins/ai-harness/hooks/minimize.test.ts",
+        "hooks/pane.test.ts": "plugins/ai-harness/hooks/pane.test.ts",
+        "hooks/register.ts": "plugins/ai-harness/hooks/register.ts",
+        "hooks/switch.test.ts": "plugins/ai-harness/hooks/switch.test.ts",
+        "hooks/tests/fixtures/many.json": "plugins/ai-harness/hooks/tests/fixtures/many.json",
+        "hooks/tests/fixtures/many.json.ts": "plugins/ai-harness/hooks/tests/fixtures/many.json.ts",
+        "hooks/tests/fixtures/other-session-only.json": "plugins/ai-harness/hooks/tests/fixtures/other-session-only.json",
+        "hooks/tests/fixtures/other-session-only.json.ts": "plugins/ai-harness/hooks/tests/fixtures/other-session-only.json.ts",
+        "hooks/tests/fixtures/reload-results.json": "plugins/ai-harness/hooks/tests/fixtures/reload-results.json",
+        "hooks/tests/fixtures/reload-results.json.ts": "plugins/ai-harness/hooks/tests/fixtures/reload-results.json.ts",
+        "hooks/tests/fixtures/toasts-off.json": "plugins/ai-harness/hooks/tests/fixtures/toasts-off.json",
+        "hooks/tests/fixtures/toasts-off.json.ts": "plugins/ai-harness/hooks/tests/fixtures/toasts-off.json.ts",
+        "hooks/tests/fixtures/waiting-draft.json": "plugins/ai-harness/hooks/tests/fixtures/waiting-draft.json",
+        "hooks/tests/fixtures/waiting-draft.json.ts": "plugins/ai-harness/hooks/tests/fixtures/waiting-draft.json.ts",
+        "hooks/tests/inbox.ts": "plugins/ai-harness/hooks/tests/inbox.ts",
+        "hooks/tests/tree.ts": "plugins/ai-harness/hooks/tests/tree.ts",
+        "hooks/tests/width.ts": "plugins/ai-harness/hooks/tests/width.ts",
+        "hooks/tests/world.ts": "plugins/ai-harness/hooks/tests/world.ts",
+        "hooks/toasts.test.ts": "plugins/ai-harness/hooks/toasts.test.ts",
+        "hooks/views.ts": "plugins/ai-harness/hooks/views.ts"
+      }
+    },
+    "pi": {
+      "profile": "translation/ai-harness/pi.json",
+      "files": {}
+    }
+  }
+}
