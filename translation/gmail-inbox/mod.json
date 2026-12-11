@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "gmail-inbox",
+  "effects": [
+    "clock",
+    "draw-ui",
+    "read-state",
+    "session-store"
+  ],
+  "behaviors": [
+    {
+      "id": "released-mail-and-drafts",
+      "requires": [
+        "released-mail-and-drafts"
+      ],
+      "effects": [
+        "read-state",
+        "draw-ui"
+      ]
+    },
+    {
+      "id": "focus-disclosure-and-opt-out",
+      "requires": [
+        "focus-disclosure-and-opt-out"
+      ],
+      "effects": [
+        "draw-ui",
+        "session-store"
+      ]
+    },
+    {
+      "id": "stale-and-foreign-mail-refusal",
+      "requires": [
+        "stale-and-foreign-mail-refusal"
+      ],
+      "effects": [
+        "read-state",
+        "clock"
+      ]
+    }
+  ],
+  "shared": {},
+  "targets": {
+    "claude": {
+      "profile": "translation/gmail-inbox/claude.json",
+      "files": {
+        ".claude-plugin/plugin.json": "plugins/gmail-inbox/.claude-plugin/plugin.json",
+        "ALLOWLIST.toml": "plugins/gmail-inbox/ALLOWLIST.toml",
+        "hooks/hooks.json": "plugins/gmail-inbox/hooks/hooks.json",
+        "hooks/register.ts": "plugins/gmail-inbox/hooks/register.ts",
+        "tests/pane.test.ts": "plugins/gmail-inbox/tests/pane.test.ts"
+      }
+    },
+    "pi": {
+      "profile": "translation/gmail-inbox/pi.json",
+      "files": {}
+    }
+  }
+}

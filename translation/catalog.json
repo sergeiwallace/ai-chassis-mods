@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "mods": {
+    "ai-harness": {
+      "manifest": "translation/ai-harness/mod.json",
+      "behaviors": [
+        "indicator-and-inbox-render",
+        "focus-disclosure-and-opt-out",
+        "draft-preserving-actions",
+        "refresh-and-timer-teardown"
+      ]
+    },
+    "gmail-inbox": {
+      "manifest": "translation/gmail-inbox/mod.json",
+      "behaviors": [
+        "released-mail-and-drafts",
+        "focus-disclosure-and-opt-out",
+        "stale-and-foreign-mail-refusal"
+      ]
+    },
+    "compact-guard": {
+      "manifest": "translation/compact-guard/mod.json",
+      "behaviors": [
+        "presence-and-idle-claim",
+        "compact-and-command-outcomes",
+        "draft-safety-and-refusal",
+        "busy-retry-expiry-and-opt-out"
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "target": "claude",
+  "api": "2.1.345",
+  "capabilities": {
+    "presence-and-idle-claim": "claude plugin test plugins/compact-guard; harness tests/test_mod_parity.py frozen tree and native suite",
+    "compact-and-command-outcomes": "claude plugin test plugins/compact-guard; harness tests/test_mod_parity.py frozen tree and native suite",
+    "draft-safety-and-refusal": "claude plugin test plugins/compact-guard; harness tests/test_mod_parity.py frozen tree and native suite",
+    "busy-retry-expiry-and-opt-out": "claude plugin test plugins/compact-guard; harness tests/test_mod_parity.py frozen tree and native suite"
+  }
+}

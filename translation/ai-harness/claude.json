@@ -1,0 +1,10 @@
+{
+  "target": "claude",
+  "api": "2.1.345",
+  "capabilities": {
+    "indicator-and-inbox-render": "claude plugin test plugins/ai-harness; harness tests/test_mod_parity.py frozen tree and native suite",
+    "focus-disclosure-and-opt-out": "claude plugin test plugins/ai-harness; harness tests/test_mod_parity.py frozen tree and native suite",
+    "draft-preserving-actions": "claude plugin test plugins/ai-harness; harness tests/test_mod_parity.py frozen tree and native suite",
+    "refresh-and-timer-teardown": "claude plugin test plugins/ai-harness; harness tests/test_mod_parity.py frozen tree and native suite"
+  }
+}
